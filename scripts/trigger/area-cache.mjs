@@ -1,8 +1,8 @@
 /**
  * Remembers the area an ability was aimed with. The system's use dialog deletes its region when the dialog is
- * submitted (draw-steel.mjs:4567), before the card exists, so the shapes are captured while the region lives:
+ * submitted (draw-steel.mjs:4588), before the card exists, so the shapes are captured while the region lives:
  * every region the system or Combat Tools places for an ability carries `flags["draw-steel"].abilitySource` =
- * the ability's uuid (draw-steel.mjs:6650; Combat Tools area-picker.mjs).
+ * the ability's uuid (draw-steel.mjs:6644; Combat Tools area-picker.mjs).
  * Combat Tools 1.2.7 creates its held region without the flag and adds it in a later update
  * (area-picker.mjs `createHeldRegion`), so flag updates are read too.
  */

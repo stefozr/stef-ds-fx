@@ -1,9 +1,9 @@
 /**
  * The ONLY reader of the Draw Steel ability card format (system.parts). The system fires no "ability used" hook
- * (draw-steel.mjs:6334 TODO), so the card is the signal. Keep every format assumption here so a system change is
+ * (draw-steel.mjs:6328 TODO), so the card is the signal. Keep every format assumption here so a system change is
  * fixed in one place.
  *
- * Draw Steel 1.1.2 (AbilityModel#use, draw-steel.mjs:6380-6470):
+ * Draw Steel 1.1.2 (AbilityModel#use, draw-steel.mjs:6401-6440):
  * - `abilityUse000000` part: `{type: "abilityUse", abilityUuid}`, always present.
  * - `tier{N}Result00000` parts: `{type: "abilityResult", tier, rolls}`, one per tier GROUP; rolls = one PowerRoll per
  *   target (`options.target` = target ACTOR uuid; `product` = tier; `isCritical`, `isNat20`) followed by one
